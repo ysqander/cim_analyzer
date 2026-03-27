@@ -1,0 +1,69 @@
+CUSTOMER REFERENCE CALL — NOTES
+NordMetrics Commercial Due Diligence
+Prepared by: [Deal Team Associate]
+Date: 6 March 2025
+
+Reference: Bergvik Industries AS
+Contact:    Rune Andreassen, CFO
+Duration:   38 minutes
+Introduced by: NordMetrics (managed reference)
+
+---
+
+OVERALL IMPRESSION
+Very positive. Andreassen was well-prepared and clearly a genuine advocate. He referenced specific ROI figures and named internal stakeholders unprompted. No hesitation to discuss contract renewal history.
+
+---
+
+RELATIONSHIP HISTORY
+- Customer since March 2020. Started with 2 sites, now 7 sites.
+- Says original purchase was driven by a board mandate to standardise KPI reporting across the group after a BCG benchmarking exercise flagged inconsistent reporting as a top-3 operational risk.
+- Has had the same CSM (Ingrid Solberg) for 4 years. Mentioned her by name twice. Described the relationship as "very personal" in a positive sense.
+
+---
+
+ON PRODUCT VALUE
+- "We went from 6 different Excel formats across our sites to one platform. The shift handover log alone saved us roughly 800 hours a year in reporting time."
+- Said the ESG module was a strong factor in last expansion — needed it for CSRD readiness. "We would have had to buy a standalone ESG tool otherwise. This was significantly cheaper."
+- Advanced Benchmarking: uses it for monthly ops review at executive level. Said it has changed how the board discusses plant performance.
+- Has not used competitor products. Evaluated one alternative (he declined to name it) before the original purchase but said it was a "much more complex implementation" and they chose NordMetrics partly on speed of deployment.
+
+---
+
+ON SWITCHING / STICKINESS
+- Asked directly: "How difficult would it be to move off the platform?" Andreassen said: "It would be a serious project. Our maintenance teams log everything in there. You would lose years of shift data continuity." Estimated internal change cost of 12–18 months of senior engineering time to replicate or migrate. Unprompted.
+- Has not received any approach from competitors in the past 12 months as far as he's aware.
+
+---
+
+ON COMMERCIAL TERMS AND PRICING
+- When asked about pricing satisfaction: "We got a good deal initially. I think we were one of their early enterprise customers and there was some commercial flexibility." He was not specific but implied the original pricing was below current list.
+- Said the 3.5% annual escalation "is fine, we model it in." No complaint about price increases.
+- Was asked if he felt he could get a better deal elsewhere. Said: "We're not looking. The switching cost doesn't justify it."
+- Note: did not volunteer, but when asked directly, acknowledged they had pushed hard on pricing in the 2024 renewal (the expansion to 7 sites). Said NordMetrics "came down on the per-site rate to get the deal done."
+
+---
+
+ON FORWARD-LOOKING INTENT
+- Renewal in 2027. "Not a question. We'll renew." 
+- Potential expansion: considering adding two additional sites in the Bergvik Packaging and Bergvik Timber subsidiaries to a group-wide enterprise agreement rather than the separate contracts those entities currently hold. "It would make sense commercially if NordMetrics can offer a group pricing structure."
+- This is the first we have heard of a potential group consolidation request.
+
+---
+
+ON WEAKNESSES / AREAS FOR IMPROVEMENT
+- Reporting export functionality: "The PDF exports are not great. We still rebuild some charts in PowerPoint for board packs."
+- Mobile app: "My plant managers asked for a mobile view. I'm told it's on the roadmap."
+- Implementation speed: "The first two sites took 6 months to go live. That was longer than sold. They've improved — the last two sites were 6 weeks."
+
+---
+
+WOULD YOU RECOMMEND?
+"Yes, without hesitation. For a mid-market manufacturer who doesn't want to build this themselves, it's the right tool."
+
+---
+
+KEY FLAGS FOR DEAL TEAM
+1. Bergvik group currently has three separate contracts (Industries, Packaging, Timber). CFO flagged interest in consolidating to a group agreement — this would likely require a pricing renegotiation and could change the revenue structure.
+2. Original pricing described as below current list — verify whether MFN clause applies to other customers and whether there is pricing inconsistency across the base.
+3. Reference was managed (introduced by NordMetrics). No unsolicited references available from this customer.

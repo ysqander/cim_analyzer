@@ -1,0 +1,82 @@
+CUSTOMER REFERENCE CALL — NOTES
+NordMetrics Commercial Due Diligence
+Prepared by: [Deal Team Associate]
+Date: 11 March 2025
+
+Reference: Volvo Components Norway AS
+Contact:    Lars-Erik Thorsen, VP Manufacturing
+            Also present: Silje Bakken, Digital Transformation Lead
+Duration:   51 minutes
+Introduced by: NordMetrics (managed reference)
+
+---
+
+OVERALL IMPRESSION
+Strong reference. Thorsen is senior, articulate, and clearly has thought about the vendor relationship commercially. Bakken provided good technical detail. Both were positive but not uncritical — offered specific product feedback and showed awareness of the competitive landscape.
+
+---
+
+RELATIONSHIP HISTORY
+- Customer since November 2020. Now in second 3-year committed term (2023–2026).
+- Original purchase was led by Thorsen as part of a broader Industry 4.0 programme. NordMetrics was selected after a structured RFP process involving three vendors.
+- Committed term structure was their request: "We wanted pricing certainty. They gave us a locked rate and we gave them a 3-year commitment. It works for both sides."
+- Bakken has managed the day-to-day relationship. Notes she works closely with the CSM (Erik Lund) — "he's good, very responsive."
+
+---
+
+ON PRODUCT VALUE
+Thorsen: "We got payback in under 18 months. The shift handover log eliminated a whole class of inter-shift blame disputes. And we use the benchmarking module in our quarterly leadership reviews."
+Bakken: "The ESG suite was added when we expanded to 3 sites in 2023. We needed it for Scope 3 reporting to our parent. It works but it's not the most sophisticated tool I've used for ESG."
+- Integration: "We've built a one-way data push from NordMetrics into our PowerBI dashboards. It took our internal team about 6 weeks but NordMetrics' API documentation was good."
+- User adoption: "We had about 60 users by month 4. The plant managers drove it — they actually wanted it."
+
+---
+
+ON SWITCHING / STICKINESS
+- Thorsen: "We're committed until 2026 regardless. But honestly, the switching cost is real. The shift log database alone has 4 years of operational history. You don't just move that."
+- Bakken: "The PowerBI integration took effort. We wouldn't rebuild that for a marginal product improvement."
+- Would consider switching at 2026 renewal if: "They stopped developing the product, or a better-integrated solution emerged from our ERP vendor." Specifically mentioned SAP and Microsoft as potential threats if they built native manufacturing KPI tools. "That would change the calculus."
+
+---
+
+ON COMPETITIVE LANDSCAPE
+- Bakken was asked if she was aware of any competitors gaining traction in the market. She mentioned two: **Factbird** (Danish, IoT-linked production monitoring — "more hardware-dependent but gaining share in food and beverage") and **Azumuta** (Belgian, strong on work instructions and SOPs — "not a direct replacement but overlaps on the digital shift log"). She had not been approached by either.
+- Thorsen: "NordMetrics' weakness is that they're not well-known outside the Nordics. If we had sites in Germany or Poland, I'm not sure the product would have the same traction."
+
+---
+
+ON COMMERCIAL TERMS AND PRICING
+- Committed term structure gave them price certainty. "We pay 4% more each year. That's the deal. I'm fine with it."
+- When asked about NordMetrics' pricing relative to market: Bakken said "we didn't re-RFP at the second term. I suspect the market has moved since 2020 and we might get a sharper price if we tested it, but the switching cost makes that a theoretical exercise."
+- Thorsen: "I'd say we're paying a fair but not cheap price for a product that works."
+
+---
+
+ON FORWARD-LOOKING INTENT
+- Will complete current 3-year term (to October 2026). Renewal "probable but not certain" — depends on whether the product roadmap progresses sufficiently.
+- Bakken: "The two things I'm watching: mobile access — they've promised it for two years and it's not there — and better native ERP integration. If those are still missing at renewal, we'd have a harder conversation."
+- Thorsen mentioned interest in a potential group-level discussion if Volvo Group's other Nordic sites were to be brought in, but said this would require a different commercial structure.
+
+---
+
+ON WEAKNESSES / AREAS FOR IMPROVEMENT
+- Mobile access (third consecutive reference to raise this unprompted)
+- ESG module depth: "Covers the basics but a serious ESG team would need more."
+- ERP integration: currently API-based and requires internal dev resource — customer-built, not vendor-supported
+- Geographic expansion: product UI not yet available in German or Polish — limits use outside Nordics
+- Roadmap communication: "We get a roadmap update once a year at the user conference. More frequent communication would be good."
+
+---
+
+WOULD YOU RECOMMEND?
+Thorsen: "Yes, for a Nordic manufacturer in the mid-market. Know that you're buying a focused product from a focused company. It does what it does very well."
+Bakken: "I'd recommend it with the caveat that you need internal resource to get the most out of it."
+
+---
+
+KEY FLAGS FOR DEAL TEAM
+1. **Product roadmap risk.** Mobile access has been promised for multiple years and not delivered — raised unprompted by 3 out of 4 references. Significant credibility gap on roadmap execution.
+2. **Competitor awareness.** Bakken named Factbird and Azumuta as emerging competitors. Worth validating these independently.
+3. **ERP integration gap.** API exists but integration is customer-built and not vendor-supported. Three of four references raised this. Increases churn risk at renewal for any customer with internal dev constraints.
+4. **Geographic ceiling.** Product is Nordic-language and Nordic-market focused. Any customer with non-Nordic sites cannot fully deploy — limits TAM and referenceability to PE-backed pan-European manufacturing groups.
+5. Reference was managed but Bakken in particular gave a notably objective view. Likely a genuine signal rather than a coached response.

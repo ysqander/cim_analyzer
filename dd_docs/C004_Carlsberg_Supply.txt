@@ -1,0 +1,89 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+Contract Reference: NM-2022-C004
+Date: 1 April 2022
+
+PARTIES
+Supplier:   NordMetrics AS, Org. No. 921 448 372, Drammensveien 130, 0277 Oslo, Norway
+Customer:   Carlsberg Supply Company A/S, CVR 34473884, Ny Carlsberg Vej 100, 1799 Copenhagen V, Denmark
+
+---
+
+1. SUBSCRIPTION AND SCOPE
+
+1.1 NordMetrics grants Customer a non-exclusive licence to access and use the NordMetrics KPI Reporting Platform for Customer's internal business operations across the licensed scope defined below.
+
+1.2 Licensed Sites:
+    - Fredericia Brewery & Distribution
+    - Fredericia Packaging Line
+
+1.3 Licensed Modules: Core KPI Dashboard, Advanced Benchmarking.
+
+1.4 Licensed Users: Up to 30 named users.
+
+---
+
+2. CONTRACT VALUE AND PAYMENT
+
+2.1 Annual Subscription Fee: EUR 125,000 (one hundred and twenty-five thousand euros), invoiced annually in advance on 1 April of each year.
+
+2.2 Payment terms: 45 days net from invoice date.
+
+---
+
+3. CONTRACT TERM AND RENEWAL
+
+3.1 Initial Term: This Agreement commenced on 1 April 2022 for an initial period of 12 months, expiring on 31 March 2023.
+
+3.2 Automatic Renewal: Following expiry of the Initial Term, and unless terminated in accordance with Clause 5, this Agreement shall renew automatically on 1 April of each year for successive 12-month periods (each a "Renewal Term"). The current Renewal Term runs from 1 April 2024 to **31 March 2025**.
+
+3.3 Non-renewal notice: To prevent automatic renewal into a subsequent Renewal Term, either party must provide written notice no later than **30 days prior to the expiry** of the then-current term.
+
+---
+
+4. PRICE ESCALATION
+
+4.1 The Annual Subscription Fee shall increase at each Renewal Term by the Danish Consumer Price Index (CPI) for the preceding 12-month period, subject to a minimum uplift of 0% and a maximum uplift of 4% per annum.
+
+4.2 NordMetrics shall provide written notice of the applicable adjusted fee no later than 45 days prior to the relevant renewal date.
+
+---
+
+5. TERMINATION FOR CONVENIENCE
+
+5.1 **Either party may terminate this Agreement at any time, with or without cause, by providing 30 (thirty) days' written notice** to the other party.
+
+5.2 In the event of termination for convenience by Customer during a prepaid subscription period, NordMetrics shall refund fees on a pro-rated daily basis for the unexpired portion of the prepaid period, less a processing fee of EUR 2,500.
+
+5.3 NordMetrics may terminate for convenience in the event of a change of control of NordMetrics AS, subject to the same 30-day notice requirement.
+
+---
+
+6. DATA AND CONFIDENTIALITY
+
+6.1 Customer data remains the property of Customer at all times. NordMetrics shall provide a data export upon request and, in any event, upon termination or expiry, within 14 days of request.
+
+---
+
+7. SERVICE LEVELS
+
+7.1 Platform availability commitment: 99.0% measured monthly.
+
+---
+
+8. LIABILITY
+
+8.1 NordMetrics' aggregate liability shall not exceed the fees paid by Customer in the 6 months preceding the relevant claim.
+
+---
+
+9. GOVERNING LAW
+
+9.1 This Agreement is governed by Danish law. Disputes shall be subject to the jurisdiction of Copenhagen City Court (Københavns Byret).
+
+---
+
+Signed for and on behalf of NordMetrics AS:
+/s/ Henrik Vaaland, CEO                    Date: 1 April 2022
+
+Signed for and on behalf of Carlsberg Supply Company A/S:
+/s/ Søren Holm, VP Operations              Date: 1 April 2022

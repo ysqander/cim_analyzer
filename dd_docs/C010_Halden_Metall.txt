@@ -1,0 +1,83 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+Contract Reference: NM-2021-C010
+Date: 15 May 2021
+
+PARTIES
+Supplier:   NordMetrics AS, Org. No. 921 448 372, Drammensveien 130, 0277 Oslo, Norway
+Customer:   Halden Metall og Industri AS, Org. No. 934 112 887, Tyska Brygge 3, 1776 Halden, Norway
+
+---
+
+1. SUBSCRIPTION AND SCOPE
+
+1.1 NordMetrics grants Customer a non-exclusive licence to access and use the NordMetrics KPI Reporting Platform for Customer's internal business operations.
+
+1.2 Licensed Sites:
+    - Halden Main Foundry
+    - Sarpsborg Secondary Processing
+
+1.3 Licensed Modules: Core KPI Dashboard.
+
+1.4 Licensed Users: Up to 25 named users.
+
+---
+
+2. CONTRACT VALUE AND PAYMENT
+
+2.1 Annual Subscription Fee: EUR 58,000 (fifty-eight thousand euros), invoiced annually in advance.
+
+2.2 Payment terms: 30 days net from invoice date.
+
+---
+
+3. CONTRACT TERM AND RENEWAL
+
+3.1 This Agreement commenced on 15 May 2021. The current subscription period runs from 15 May 2024 to **14 May 2025**.
+
+3.2 Automatic Renewal: Unless either party provides written notice of non-renewal no later than 60 days prior to expiry of the then-current period, this Agreement shall renew automatically for successive 12-month periods.
+
+---
+
+4. PRICE ESCALATION
+
+4.1 The Annual Subscription Fee shall increase at each renewal by Norwegian CPI for the preceding 12 months, with no floor or cap.
+
+---
+
+5. TERMINATION FOR CONVENIENCE
+
+5.1 Either party may terminate this Agreement during any subscription period by providing **60 (sixty) days' written notice** to the other party.
+
+5.2 In the event of termination for convenience by Customer, NordMetrics shall refund prepaid fees on a pro-rated basis for the unexpired period following the effective termination date.
+
+---
+
+6. MODULE SCOPE LIMITATION
+
+6.1 Customer has elected to subscribe to the Core KPI Dashboard only. Customer acknowledges that the Advanced Benchmarking and ESG Reporting Suite modules are available as optional add-ons at the then-current list price and that no discount applicable to the Core Dashboard is guaranteed to extend to any additional modules.
+
+---
+
+7. SERVICE LEVELS
+
+7.1 Platform availability commitment: 99.0% measured monthly.
+
+---
+
+8. LIABILITY
+
+8.1 NordMetrics' aggregate liability shall not exceed the fees paid by Customer in the 12 months preceding the relevant claim.
+
+---
+
+9. GOVERNING LAW
+
+9.1 This Agreement is governed by Norwegian law. Disputes shall be referred to Halden District Court (Halden tingrett).
+
+---
+
+Signed for and on behalf of NordMetrics AS:
+/s/ Henrik Vaaland, CEO                    Date: 15 May 2021
+
+Signed for and on behalf of Halden Metall og Industri AS:
+/s/ Per-Erik Svendsen, CEO                 Date: 15 May 2021

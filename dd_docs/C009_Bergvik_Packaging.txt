@@ -1,0 +1,84 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+Contract Reference: NM-2021-C009
+Date: 1 June 2021
+
+PARTIES
+Supplier:   NordMetrics AS, Org. No. 921 448 372, Drammensveien 130, 0277 Oslo, Norway
+Customer:   Bergvik Packaging AB, Org. nr. 556712-4401, Fabriksvägen 12, 652 21 Karlstad, Sweden
+
+---
+
+1. SUBSCRIPTION AND SCOPE
+
+1.1 NordMetrics grants Customer a non-exclusive licence to access and use the NordMetrics KPI Reporting Platform for Customer's internal business operations.
+
+1.2 Licensed Sites:
+    - Karlstad Corrugated Packaging Plant
+
+1.3 Licensed Modules: Core KPI Dashboard, ESG Reporting Suite.
+
+1.4 Licensed Users: Up to 20 named users.
+
+---
+
+2. CONTRACT VALUE AND PAYMENT
+
+2.1 Annual Subscription Fee: EUR 68,000 (sixty-eight thousand euros), invoiced annually in advance.
+
+2.2 Payment terms: 30 days net from invoice date.
+
+---
+
+3. CONTRACT TERM AND RENEWAL
+
+3.1 This Agreement commenced on 1 June 2021. The current subscription period runs from 1 June 2024 to **31 May 2025**.
+
+3.2 Automatic Renewal: Unless either party provides written notice of non-renewal no later than **60 days prior to expiry**, this Agreement shall automatically renew for successive 12-month periods.
+
+3.3 No termination for convenience is available during a committed subscription period except in the event of material breach by the other party.
+
+---
+
+4. PRICE ESCALATION
+
+4.1 The Annual Subscription Fee shall increase at each renewal by Swedish CPI for the preceding 12 months, subject to a minimum uplift of 2% and maximum of 5%.
+
+---
+
+5. PARENT COMPANY RELATIONSHIP
+
+5.1 Customer acknowledges that this Agreement is entered into by Bergvik Packaging AB as an independent legal entity. **Bergvik Industries AS (the ultimate parent of Bergvik Packaging AB within the Bergvik Group) is not a party to this Agreement and bears no liability for Customer's obligations hereunder.**
+
+5.2 Notwithstanding Clause 5.1, any permitted assignment of this Agreement within the Bergvik Group shall require prior written consent of NordMetrics, not to be unreasonably withheld.
+
+---
+
+6. DATA AND CONFIDENTIALITY
+
+6.1 Customer data remains the property of Customer. NordMetrics may use aggregated anonymised data for benchmarking purposes.
+
+---
+
+7. SERVICE LEVELS
+
+7.1 Platform availability commitment: 99.5% measured monthly.
+
+---
+
+8. LIABILITY
+
+8.1 NordMetrics' aggregate liability shall not exceed the fees paid in the 12 months preceding the relevant claim.
+
+---
+
+9. GOVERNING LAW
+
+9.1 This Agreement is governed by Swedish law. Disputes shall be referred to the District Court of Karlstad (Värmlands tingsrätt).
+
+---
+
+Signed for and on behalf of NordMetrics AS:
+/s/ Henrik Vaaland, CEO                    Date: 1 June 2021
+
+Signed for and on behalf of Bergvik Packaging AB:
+/s/ Anna Lindqvist, Managing Director      Date: 1 June 2021

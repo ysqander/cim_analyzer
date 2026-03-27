@@ -1,0 +1,51 @@
+customer_id,customer_name,country,segment,arr_eur,arr_prior_year_eur,contract_start,renewal_date,contract_type,csm_owner
+C001,Bergvik Industries AS,NO,Metal & Engineering,197000,148000,2020-03-01,2027-03-01,MULTI_AUTO,Ingrid Solberg
+C002,Tampere Food Group OY,FI,Food & Beverage,162000,162000,2021-09-01,2025-06-01,ANNUAL_MANUAL,Ingrid Solberg
+C003,Volvo Components Norway AS,NO,Automotive,138000,125000,2020-11-01,2026-11-01,MULTI_AUTO,Erik Lund
+C004,Carlsberg Supply Company A/S,DK,Food & Beverage,125000,125000,2022-04-01,2025-04-01,ANNUAL_AUTO,Erik Lund
+C005,Norsk Stål AS,NO,Metal & Engineering,108000,108000,2021-02-01,2026-02-01,MULTI_AUTO,Ingrid Solberg
+C006,SSAB Nordic AB,SE,Metal & Engineering,95000,82000,2021-08-15,2025-08-15,ANNUAL_AUTO,Erik Lund
+C007,Orkla Food Ingredients AS,NO,Food & Beverage,88000,88000,2022-03-01,2025-09-01,ANNUAL_AUTO,Marte Dahl
+C008,Metsä Board Nordic AB,SE,Paper & Forestry,75000,58000,2020-10-01,2025-10-01,ANNUAL_AUTO,Marte Dahl
+C009,Bergvik Packaging AB,SE,Paper & Forestry,68000,55000,2021-06-01,2025-06-01,ANNUAL_AUTO,Erik Lund
+C010,Halden Metall og Industri AS,NO,Metal & Engineering,58000,58000,2021-05-15,2025-05-15,ANNUAL_AUTO,Ingrid Solberg
+C011,Raufoss Technology AS,NO,Automotive,62000,55000,2021-01-01,2026-01-01,MULTI_AUTO,Erik Lund
+C012,UPM Nordics AB,SE,Paper & Forestry,58000,58000,2022-09-01,2025-09-01,ANNUAL_AUTO,Marte Dahl
+C013,Bergvik Timber AS,NO,Paper & Forestry,45000,45000,2022-01-15,2025-01-15,ANNUAL_MANUAL,Marte Dahl
+C014,Kongsberg Automotive AS,NO,Automotive,52000,52000,2021-05-01,2025-02-01,ANNUAL_MANUAL,Erik Lund
+C015,HKScan Nordic OY,FI,Food & Beverage,48000,48000,2022-11-01,2025-11-01,ANNUAL_AUTO,Ingrid Solberg
+C016,Hydro Aluminium Profiles AS,NO,Metal & Engineering,50000,42000,2021-06-01,2026-06-01,MULTI_AUTO,Ingrid Solberg
+C017,Aker Solutions Manufacturing,NO,Metal & Engineering,48000,48000,2023-03-01,2025-09-01,ANNUAL_MANUAL,Erik Lund
+C018,Stora Enso Packaging AB,SE,Paper & Forestry,44000,44000,2022-08-01,2025-08-01,ANNUAL_AUTO,Marte Dahl
+C019,Fazer Food Services AB,SE,Food & Beverage,42000,35000,2023-05-01,2026-05-01,MULTI_AUTO,Marte Dahl
+C020,Lantmännen Unibake AB,SE,Food & Beverage,40000,40000,2022-07-01,2025-07-01,ANNUAL_AUTO,Erik Lund
+C021,Norcod AS,NO,Food & Beverage,38000,32000,2023-02-01,2025-08-01,ANNUAL_AUTO,Ingrid Solberg
+C022,Elkem Silicon Materials AS,NO,Metal & Engineering,36000,36000,2022-10-01,2025-10-01,ANNUAL_AUTO,Ingrid Solberg
+C023,Dynea AS,NO,Metal & Engineering,35000,38000,2023-01-01,2025-07-01,ANNUAL_MANUAL,Erik Lund
+C024,Veidekke Industri AS,NO,Other Manufacturing,34000,28000,2023-06-01,2026-06-01,MULTI_AUTO,Marte Dahl
+C025,Helly Hansen Manufacturing AS,NO,Other Manufacturing,32000,32000,2022-12-01,2025-12-01,ANNUAL_AUTO,Marte Dahl
+C026,Arla Foods Denmark A/S,DK,Food & Beverage,30000,30000,2022-05-01,2025-05-01,ANNUAL_MANUAL,Erik Lund
+C027,Outokumpu Finland OY,FI,Metal & Engineering,30000,25000,2023-09-01,2026-09-01,MULTI_AUTO,Ingrid Solberg
+C028,Cloetta AB,SE,Food & Beverage,28000,28000,2022-06-15,2025-06-15,ANNUAL_AUTO,Marte Dahl
+C029,Yara Industrial Gases AS,NO,Other Manufacturing,28000,28000,2023-04-01,2025-10-01,ANNUAL_AUTO,Ingrid Solberg
+C030,Statkraft Varme AS,NO,Other Manufacturing,26000,22000,2023-07-01,2026-07-01,MULTI_AUTO,Erik Lund
+C031,Nammo Raufoss AS,NO,Automotive,25000,25000,2023-08-01,2025-08-01,ANNUAL_AUTO,Marte Dahl
+C032,Trelleborg Sealing AB,SE,Automotive,24000,20000,2023-11-01,2026-11-01,MULTI_AUTO,Erik Lund
+C033,Freudenberg Nordic AB,SE,Automotive,23000,23000,2024-01-01,2025-07-01,ANNUAL_MANUAL,Marte Dahl
+C034,Pölkky OY,FI,Paper & Forestry,22000,22000,2023-05-15,2025-05-15,ANNUAL_AUTO,Ingrid Solberg
+C035,Hias IKS,NO,Other Manufacturing,21000,18000,2024-02-01,2026-02-01,ANNUAL_AUTO,Marte Dahl
+C036,Rieber & Søn AS,NO,Food & Beverage,20000,20000,2024-03-01,2025-09-01,ANNUAL_AUTO,Ingrid Solberg
+C037,Elanders Sverige AB,SE,Other Manufacturing,19000,19000,2023-10-01,2025-10-01,ANNUAL_AUTO,Erik Lund
+C038,Nordic Bulk Carriers A/S,DK,Other Manufacturing,18000,15000,2024-04-01,2026-04-01,ANNUAL_AUTO,Marte Dahl
+C039,Fiskars Group OY AB,FI,Other Manufacturing,17000,17000,2023-12-01,2025-12-01,ANNUAL_AUTO,Ingrid Solberg
+C040,Enfo OY,FI,Other Manufacturing,16000,16000,2024-01-15,2026-01-15,ANNUAL_AUTO,Erik Lund
+C041,Polarised Packaging AS,NO,Paper & Forestry,15000,12000,2024-05-01,2026-05-01,ANNUAL_AUTO,Marte Dahl
+C042,Ålesund Metall AS,NO,Metal & Engineering,14000,14000,2024-07-01,2025-07-01,ANNUAL_AUTO,Ingrid Solberg
+C043,Dagrofa A/S,DK,Food & Beverage,13000,13000,2024-08-01,2025-08-01,ANNUAL_AUTO,Marte Dahl
+C044,Konecranes Finland OY,FI,Automotive,12000,12000,2024-09-01,2025-09-01,ANNUAL_MANUAL,Erik Lund
+C045,Gyldendal Trykkeri A/S,DK,Paper & Forestry,11000,11000,2024-06-01,2025-06-01,ANNUAL_AUTO,Marte Dahl
+C046,Haugaland Kraft AS,NO,Other Manufacturing,11000,9000,2024-10-01,2026-10-01,ANNUAL_AUTO,Ingrid Solberg
+C047,Moelven Industrier AS,NO,Paper & Forestry,10000,10000,2024-03-15,2025-09-15,ANNUAL_AUTO,Erik Lund
+C048,Havfisk AS,NO,Food & Beverage,10000,10000,2024-11-01,2026-11-01,ANNUAL_AUTO,Marte Dahl
+C049,Ekornes AS,NO,Other Manufacturing,9000,9000,2024-02-15,2026-02-15,ANNUAL_AUTO,Ingrid Solberg
+C050,Hattfjelldal Metall AS,NO,Metal & Engineering,8000,8000,2024-12-01,2025-12-01,ANNUAL_AUTO,Erik Lund

@@ -1,0 +1,119 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+Contract Reference: NM-2020-C001
+Date: 1 March 2020
+
+PARTIES
+Supplier:   NordMetrics AS, Org. No. 921 448 372, Drammensveien 130, 0277 Oslo, Norway
+Customer:   Bergvik Industries AS, Org. No. 912 304 811, Industriveien 45, 3950 Brevik, Norway
+
+---
+
+1. SUBSCRIPTION AND SCOPE
+
+1.1 NordMetrics grants Customer a non-exclusive, non-transferable licence to access and use the NordMetrics KPI Reporting Platform (the "Platform") for Customer's internal business operations across the licensed sites listed in Schedule A.
+
+1.2 Licensed Sites (as of the most recent Order Form dated 14 January 2024):
+    - Brevik Main Plant
+    - Notodden Processing Facility
+    - Porsgrunn Cold Rolling
+    - Herøya Extrusion
+    - Rjukan Fabrication
+    - Drammen Distribution Hub
+    - Kongsberg Assembly
+
+1.3 Licensed Modules: Core KPI Dashboard, Advanced Benchmarking, ESG Reporting Suite, Shift Handover Log.
+
+1.4 Licensed Users: Unlimited named users within licensed sites.
+
+---
+
+2. CONTRACT VALUE AND PAYMENT
+
+2.1 Annual Subscription Fee: EUR 197,000 (one hundred and ninety-seven thousand euros), invoiced annually in advance on the anniversary of the Commencement Date.
+
+2.2 Payment terms: 30 days net from invoice date.
+
+2.3 Late payment interest: NIBOR + 2% per annum on outstanding balances.
+
+---
+
+3. CONTRACT TERM AND RENEWAL
+
+3.1 Initial Term: This Agreement commenced on 1 March 2020 and, following two prior renewal cycles, is currently in its third term, expiring on 28 February 2027 (the "Current Term").
+
+3.2 Automatic Renewal: Unless either party provides written notice of non-renewal no later than **90 days prior to expiry of the Current Term**, this Agreement shall automatically renew for successive periods of 12 months on the same terms and conditions, subject only to any price adjustment under Clause 4.
+
+3.3 There is no right of early termination for convenience during any committed term. Termination prior to expiry is available only in the event of material uncured breach (Clause 9) or insolvency (Clause 10).
+
+---
+
+4. PRICE ESCALATION
+
+4.1 From the second contract year onwards, the Annual Subscription Fee shall increase on each anniversary of the Commencement Date by the greater of:
+    (a) 3.5% per annum; or
+    (b) the change in the Norwegian Consumer Price Index (CPI) over the preceding 12-month period.
+
+4.2 NordMetrics shall provide written notice of the adjusted fee no later than 60 days prior to the relevant anniversary date.
+
+---
+
+5. EXCLUSIVITY AND MOST FAVOURED NATION
+
+5.1 This Agreement does not confer exclusivity on either party.
+
+5.2 Most Favoured Nation: NordMetrics warrants that the per-site subscription rate applicable to Customer shall not exceed the rate offered to any other customer with a comparable number of licensed sites and modules for a period of 24 months from the date of each Order Form.
+
+---
+
+6. DATA AND CONFIDENTIALITY
+
+6.1 All operational data uploaded by Customer to the Platform remains the property of Customer. NordMetrics may use aggregated, anonymised data for benchmarking and product improvement purposes.
+
+6.2 Each party shall maintain the confidentiality of the other party's confidential information using the same degree of care applied to its own confidential information, but no less than reasonable care.
+
+---
+
+7. SERVICE LEVELS
+
+7.1 NordMetrics commits to a platform availability of 99.5% measured monthly, excluding scheduled maintenance windows communicated with at least 5 business days' notice.
+
+7.2 Critical support (platform unavailable): response within 2 business hours, resolution target 8 business hours.
+
+---
+
+8. LIABILITY
+
+8.1 NordMetrics' aggregate liability under this Agreement shall not exceed the total fees paid by Customer in the 12 months preceding the event giving rise to the claim.
+
+8.2 Neither party shall be liable for indirect or consequential loss.
+
+---
+
+9. TERMINATION FOR BREACH
+
+9.1 Either party may terminate this Agreement by written notice if the other party commits a material breach and fails to remedy that breach within 30 days of written notice specifying the breach in reasonable detail.
+
+---
+
+10. GOVERNING LAW
+
+10.1 This Agreement is governed by Norwegian law. Any disputes shall be subject to the exclusive jurisdiction of Oslo District Court (Oslo tingrett).
+
+---
+
+SCHEDULE A — LICENSED SITES
+See Clause 1.2 above.
+
+SCHEDULE B — ORDER FORM HISTORY
+- Original Order Form: 1 March 2020 — 2 sites, EUR 85,000/year
+- Amendment 1: 15 June 2021 — added Porsgrunn and Herøya, EUR 125,000/year
+- Amendment 2: 3 September 2022 — added ESG module, EUR 155,000/year
+- Amendment 3: 14 January 2024 — added Rjukan, Drammen, Kongsberg, EUR 197,000/year
+
+---
+
+Signed for and on behalf of NordMetrics AS:
+/s/ Henrik Vaaland, CEO                    Date: 14 January 2024
+
+Signed for and on behalf of Bergvik Industries AS:
+/s/ Rune Andreassen, CFO                   Date: 14 January 2024

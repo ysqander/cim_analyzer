@@ -1,0 +1,75 @@
+CUSTOMER REFERENCE CALL — NOTES
+NordMetrics Commercial Due Diligence
+Prepared by: [Deal Team Associate]
+Date: 7 March 2025
+
+Reference: Tampere Food Group OY
+Contact:    Kaisa Mäkinen, Procurement Director (original contract signatory)
+            Joined by: Juhani Korhonen, Head of Operations (15 min, joined late)
+Duration:   42 minutes
+Introduced by: NordMetrics (managed reference)
+
+---
+
+OVERALL IMPRESSION
+Mixed. Mäkinen was professional but notably measured — chose words carefully, paused before answering pricing questions. Not an advocate in the way Bergvik's CFO was. Korhonen (Ops) was warmer and more product-focused when he joined.
+
+---
+
+RELATIONSHIP HISTORY
+- Customer since September 2021. Three sites. Contract has not expanded in scope since original purchase.
+- The procurement team, not operations, led the original purchase. Korhonen said he was brought in after go-live and that it took "longer than expected to get buy-in from the plant floor."
+- Two CSM transitions in 3.5 years. Currently with Ingrid Solberg. Mäkinen said the CSM transitions were "disruptive" and that they had to re-explain their setup to the new CSM each time.
+
+---
+
+ON PRODUCT VALUE
+Korhonen: "The core dashboard is genuinely useful. We run our Monday ops meetings from it. The shift log took 9 months to get full adoption but it's now part of the routine."
+Mäkinen: "The ROI is there but it took longer than we expected to realise."
+- They have not purchased any additional modules. Mäkinen said they were offered the ESG suite at renewal and "the price uplift wasn't justified given that we already have a partial ESG solution in SAP."
+- Korhonen said he would like to see better integration with their SAP system. Said the current setup requires "manual export from NordMetrics into SAP monthly" which is a known pain point.
+
+---
+
+ON SWITCHING / STICKINESS
+- Asked directly whether they had evaluated alternatives: Mäkinen said **"Yes, we are in the middle of a market review."** Confirmed they have spoken to at least one competitor but declined to name it. Said the review was prompted by the renewal negotiation.
+- Said the switch cost is "real but not prohibitive. The data export is straightforward and we've kept our own backups."
+- Korhonen seemed less aware of the market review. He said: "I hope we stay. The product works for us." Possible disconnect between procurement and operations on renewal intent.
+
+---
+
+ON COMMERCIAL TERMS AND PRICING
+- Mäkinen was direct: **"We were surprised by the pricing in the renewal discussion."** Said NordMetrics proposed a 12% uplift on renewal (above the CPI mechanism — note: this contract has no automatic price escalation, so the renewal price is fully negotiated). She described it as "significantly above what we modelled."
+- When asked if a compromise had been reached: "We are still in discussion. The current term has been extended to May. We have not agreed on a price for the next period."
+- Did not confirm whether they intend to renew. Said it would "depend on the commercial outcome of the current discussion."
+- Note: the gap between the renewal deadline and the current status is a meaningful churn signal.
+
+---
+
+ON FORWARD-LOOKING INTENT
+- No confirmed renewal as of call date (7 March 2025). Renewal deadline extended to 31 May 2025.
+- Mäkinen: "We will make a decision by end of April."
+- Would not be drawn on probability of renewal. Said it was "a commercial decision" and that the market review results would inform it.
+
+---
+
+ON WEAKNESSES / AREAS FOR IMPROVEMENT
+- CSM continuity (see above)
+- SAP integration gap
+- Mobile access (same as Bergvik — consistent theme)
+- Onboarding: "Implementation took 7 months for our third site. Too slow."
+
+---
+
+WOULD YOU RECOMMEND?
+Mäkinen: "I would say it does what it says. Whether the price is right is a separate question."
+Korhonen: "For a manufacturer our size, yes — if the commercial terms work out."
+
+---
+
+KEY FLAGS FOR DEAL TEAM
+1. **Active market review underway.** Tampere Food is evaluating at least one competitor. This is a €162k ARR customer (7.2% of total ARR in the data room extract).
+2. **Renewal not confirmed.** Current term expires 31 May 2025. Price negotiation ongoing. Management proposed a 12% uplift on a contract with no escalation clause — customer pushing back.
+3. Disconnect between procurement (cautious) and operations (supportive) on renewal intent.
+4. CSM churn mentioned as a specific dissatisfier — worth asking NordMetrics management about CSM turnover rates.
+5. Reference was managed. Mäkinen agreed to the call reluctantly per the introduction email (noted in NordMetrics' email to deal team).

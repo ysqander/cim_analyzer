@@ -1,0 +1,93 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+Contract Reference: NM-2021-C002
+Date: 1 September 2021
+
+PARTIES
+Supplier:   NordMetrics AS, Org. No. 921 448 372, Drammensveien 130, 0277 Oslo, Norway
+Customer:   Tampere Food Group OY, Business ID 2341188-4, Teollisuuskatu 22, 33100 Tampere, Finland
+
+---
+
+1. SUBSCRIPTION AND SCOPE
+
+1.1 NordMetrics grants Customer a non-exclusive licence to access and use the NordMetrics KPI Reporting Platform (the "Platform") for Customer's internal business operations.
+
+1.2 Licensed Sites:
+    - Tampere Main Processing Plant
+    - Hämeenlinna Secondary Facility
+    - Lahti Cold Storage & Distribution
+
+1.3 Licensed Modules: Core KPI Dashboard, Shift Handover Log.
+
+1.4 Licensed Users: Up to 45 named users.
+
+---
+
+2. CONTRACT VALUE AND PAYMENT
+
+2.1 Annual Subscription Fee: EUR 162,000 (one hundred and sixty-two thousand euros), invoiced annually in advance.
+
+2.2 Payment terms: 30 days net from invoice date.
+
+---
+
+3. CONTRACT TERM AND RENEWAL
+
+3.1 Initial Term: This Agreement commenced on 1 September 2021. The current subscription period expires on **31 May 2025**.
+
+3.2 Renewal: **This Agreement does not renew automatically.** At least 60 days prior to the expiry of the then-current subscription period, the parties shall negotiate in good faith the terms of any renewal. If no written renewal agreement is executed prior to the expiry date, this Agreement shall expire and Customer's access to the Platform shall be suspended.
+
+3.3 Either party may elect not to renew this Agreement without cause by providing written notice to the other party no later than 60 days prior to the expiry date.
+
+---
+
+4. PRICE ESCALATION
+
+4.1 The Annual Subscription Fee for any renewal period shall be agreed between the parties as part of the renewal negotiation under Clause 3.2. **There is no automatic price escalation mechanism under this Agreement.**
+
+4.2 NordMetrics shall provide its proposed fee for the renewal period no later than 90 days prior to expiry.
+
+---
+
+5. TERMINATION FOR CONVENIENCE
+
+5.1 Either party may terminate this Agreement during a subscription period by providing **90 days' written notice** to the other party. In the event of termination for convenience by Customer, NordMetrics shall refund a pro-rated portion of prepaid fees covering the period following the effective termination date.
+
+---
+
+6. DATA AND CONFIDENTIALITY
+
+6.1 All operational data uploaded by Customer to the Platform remains the property of Customer. Upon termination or expiry, NordMetrics shall make Customer data available for export in a standard format for a period of 30 days, after which data shall be deleted.
+
+---
+
+7. SERVICE LEVELS
+
+7.1 Platform availability commitment: 99.0% measured monthly.
+
+7.2 Support response times as per NordMetrics' standard support policy in effect at the time of the relevant incident.
+
+---
+
+8. LIABILITY
+
+8.1 NordMetrics' aggregate liability shall not exceed the fees paid in the 12 months preceding the relevant claim.
+
+---
+
+9. GOVERNING LAW
+
+9.1 This Agreement is governed by Finnish law. Any disputes shall be referred to the District Court of Tampere (Pirkanmaan käräjäoikeus).
+
+---
+
+Signed for and on behalf of NordMetrics AS:
+/s/ Henrik Vaaland, CEO                    Date: 1 September 2021
+
+Signed for and on behalf of Tampere Food Group OY:
+/s/ Kaisa Mäkinen, Procurement Director    Date: 1 September 2021
+
+---
+
+NOTE — RENEWAL STATUS (internal NordMetrics CRM note, appended):
+Renewal discussion initiated 15 January 2025. Customer requested 90-day extension to current terms while internal procurement review is completed. Extension letter signed 14 February 2025, extending expiry to 31 May 2025. Renewal outcome uncertain as of March 2025.

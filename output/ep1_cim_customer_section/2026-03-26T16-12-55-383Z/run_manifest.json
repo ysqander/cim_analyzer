@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-03-26T16-12-55-383Z",
+  "docsDir": "/Users/alexanderadamov/Documents/macbook/Programming/cim_analyzer/dd_docs",
+  "cimFile": "ep1_cim_customer_section.md",
+  "cimPath": "/Users/alexanderadamov/Documents/macbook/Programming/cim_analyzer/dd_docs/ep1_cim_customer_section.md",
+  "model": "gpt-5.4-mini",
+  "reasoningEffort": "high",
+  "artifacts": {
+    "extracted": "01_extracted_claims.csv",
+    "validated": "02_claim_validation.csv",
+    "additional": "03_additional_claims.csv"
+  }
+}

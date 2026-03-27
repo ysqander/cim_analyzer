@@ -1,0 +1,71 @@
+CUSTOMER REFERENCE CALL — NOTES
+NordMetrics Commercial Due Diligence
+Prepared by: [Deal Team Associate]
+Date: 10 March 2025
+
+Reference: Halden Metall og Industri AS
+Contact:    Per-Erik Svendsen, CEO
+Duration:   28 minutes
+Introduced by: NordMetrics (managed reference)
+
+---
+
+OVERALL IMPRESSION
+Friendly and straightforward. Svendsen is the CEO of a relatively small company (estimated €80–100M revenue) and is clearly a hands-on operator. He's a genuine user of the product but has not expanded or deepened use. Not an enthusiastic advocate but not a detractor. Gave honest answers without prompting.
+
+---
+
+RELATIONSHIP HISTORY
+- Customer since May 2021. Two sites. Contract scope unchanged since original purchase.
+- Signed personally. Said he was introduced to NordMetrics by "a guy I know at Norsk Industriforbund" (the Norwegian manufacturing federation — confirms the referral channel management describes).
+- Has been on the Core Dashboard only. Was offered Advanced Benchmarking two years ago but said: "I don't need fancy benchmarking. I know how my plants run."
+
+---
+
+ON PRODUCT VALUE
+- Uses it for daily production tracking and shift handover. "It replaced a whiteboard in the break room, essentially. And a lot of arguments about who said what on the last shift."
+- Said adoption was fast — "two months and everyone was using it."
+- Has not integrated with any other system. Standalone use only.
+- When asked about ROI: "I couldn't give you a number. It makes things smoother. I haven't counted what that's worth."
+
+---
+
+ON SWITCHING / STICKINESS
+- Asked directly: "We're on a fairly simple use case. If someone else offered the same thing for less, I'd probably look at it."
+- Said he hasn't been approached by competitors. "Maybe they don't think we're big enough to bother with."
+- Acknowledged he could export his data and migrate. "It's not like moving a factory. It would be a few weeks of disruption."
+- Does not see NordMetrics as mission-critical in the way a larger multi-site customer might. Described it as "very useful, not indispensable."
+
+---
+
+ON COMMERCIAL TERMS AND PRICING
+- Satisfied with pricing. "€58,000 a year for two sites. It's fine. I don't think I'm getting ripped off."
+- Was not aware of the price escalation clause detail. When explained, said: "That's reasonable. Prices go up."
+- No complaints about billing or payment process.
+
+---
+
+ON FORWARD-LOOKING INTENT
+- Expects to renew. "I'll keep renewing as long as it keeps working and the price doesn't get silly."
+- No expansion planned. "Two sites is all we have."
+- If headcount grew: "I'd probably add users. I wouldn't see a reason to switch."
+
+---
+
+ON WEAKNESSES / AREAS FOR IMPROVEMENT
+- Mobile access: mentioned it without prompting. "My foreman keeps asking about a phone app."
+- Reporting: "The exports could be better. I sometimes copy-paste into Excel for my board meetings."
+- Support: "Response time is good. The people are helpful. Once I had a problem at midnight on a Sunday and someone called me back within the hour." (Likely flagging the strength of the support team rather than a weakness.)
+
+---
+
+WOULD YOU RECOMMEND?
+"Yes. For a manufacturer who wants something simple that works, it's good. If you want something that integrates with everything and has a team of consultants supporting it, maybe look elsewhere."
+
+---
+
+KEY FLAGS FOR DEAL TEAM
+1. Light user — Core Dashboard only, no expansion in 4 years, no integration depth. This customer's switching cost is lower than management's narrative implies for the full base.
+2. Price sensitivity exists but is not acute. Would churn if pricing became "silly" — subjective threshold.
+3. Confirmed the manufacturing federation referral channel — useful validation of management's go-to-market claims.
+4. Mobile gap raised unprompted for second time across reference calls — product gap worth noting.
